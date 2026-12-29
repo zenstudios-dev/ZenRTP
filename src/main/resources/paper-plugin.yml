@@ -1,0 +1,38 @@
+name: ZenRTP
+version: v1.2.0-alpha.1+mc1.21-26.3
+main: me.maybeizen.ZenRTP.ZenRTP
+api-version: '1.21'
+folia-supported: true
+description: A simple and powerful random teleportation solution for Minecraft servers
+authors: ["maybeizen"]
+website: https://maybeizen.space
+dependencies:
+    server:
+        Vault:
+            load: BEFORE
+            required: false
+            join-classpath: true
+        PlaceholderAPI:
+            load: BEFORE
+            required: false
+            join-classpath: false
+
+permissions:
+    zenrtp.use:
+        description: Allows using /rtp
+        default: true
+    zenrtp.others:
+        description: Allows using /rtpo to teleport other players
+        default: op
+    zenrtp.admin:
+        description: Allows using /zenrtp reload
+        default: op
+    zenrtp.bypass.cooldown:
+        description: Bypass RTP cooldown
+        default: op
+    zenrtp.bypass.cost:
+        description: Bypass RTP costs
+        default: op
+    zenrtp.bypass.daily:
+        description: Bypass daily RTP limit
+        default: op

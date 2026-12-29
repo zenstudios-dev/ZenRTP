@@ -1,0 +1,260 @@
+Native Paper runtime console evidence, 2026-10-24.
+
+paper 1.21 build 130 — startup-smoke-pass
+[11:36:19 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:36:22 INFO]: Starting minecraft server version 1.21
+[11:36:23 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:36:23 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:36:24 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+purpur 1.21 build 2284 — startup-smoke-pass
+[11:19:21 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:19:25 INFO]: Starting minecraft server version 1.21
+[11:19:28 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:19:29 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:19:29 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+paper 1.21.1 build 133 — startup-smoke-pass
+[11:19:35 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:19:38 INFO]: Starting minecraft server version 1.21.1
+[11:19:41 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:19:41 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:19:41 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+purpur 1.21.1 build 2329 — startup-smoke-pass
+[11:19:47 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:19:50 INFO]: Starting minecraft server version 1.21.1
+[11:19:52 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:19:52 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:19:52 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+paper 1.21.3 build 83 — startup-smoke-pass
+[11:19:59 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:20:02 INFO]: Starting minecraft server version 1.21.3
+[11:20:05 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:20:05 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:20:05 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+purpur 1.21.3 build 2358 — startup-smoke-pass
+[11:20:11 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:20:13 INFO]: Starting minecraft server version 1.21.3
+[11:20:16 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:20:16 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:20:16 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+paper 1.21.4 build 232 — startup-smoke-pass
+[11:20:23 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:20:27 INFO]: Starting minecraft server version 1.21.4
+[11:20:29 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:20:29 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:20:29 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+purpur 1.21.4 build 2416 — startup-smoke-pass
+[11:20:35 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:20:39 INFO]: Starting minecraft server version 1.21.4
+[11:20:42 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:20:42 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:20:42 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+folia 1.21.4 build 6 — startup-smoke-pass
+[11:36:25 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:36:28 INFO]: Starting minecraft server version 1.21.4
+[11:36:29 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:36:29 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:36:29 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+paper 1.21.5 build 114 — startup-smoke-pass
+[11:20:48 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:20:51 INFO]: Starting minecraft server version 1.21.5
+[11:20:53 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:20:53 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:20:53 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+purpur 1.21.5 build 2450 — startup-smoke-pass
+[11:20:59 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:21:02 INFO]: Starting minecraft server version 1.21.5
+[11:21:05 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:21:05 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:21:05 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+folia 1.21.5 build 12 — startup-smoke-pass
+[11:21:10 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:21:13 INFO]: Starting minecraft server version 1.21.5
+[11:21:14 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:21:15 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:21:15 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+paper 1.21.6 build 48 — startup-smoke-pass
+[11:21:20 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:21:24 INFO]: Starting minecraft server version 1.21.6
+[11:21:26 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:21:26 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:21:26 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+purpur 1.21.6 build 2465 — startup-smoke-pass
+[11:21:32 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:21:35 INFO]: Starting minecraft server version 1.21.6
+[11:21:38 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:21:38 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:21:38 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+folia 1.21.6 build 6 — startup-smoke-pass
+[11:21:44 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:21:48 INFO]: Starting minecraft server version 1.21.6
+[11:21:48 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:21:49 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:21:49 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+paper 1.21.7 build 32 — startup-smoke-pass
+[11:21:55 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:21:58 INFO]: Starting minecraft server version 1.21.7
+[11:22:00 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:22:01 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:22:01 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+purpur 1.21.7 build 2477 — startup-smoke-pass
+[11:22:07 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:22:10 INFO]: Starting minecraft server version 1.21.7
+[11:22:13 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:22:13 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:22:13 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+paper 1.21.8 build 60 — startup-smoke-pass
+[11:22:19 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:22:22 INFO]: Starting minecraft server version 1.21.8
+[11:22:24 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:22:24 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:22:25 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+purpur 1.21.8 build 2497 — startup-smoke-pass
+[11:22:31 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:22:34 INFO]: Starting minecraft server version 1.21.8
+[11:22:37 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:22:37 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:22:37 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+folia 1.21.8 build 6 — startup-smoke-pass
+[11:22:43 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:22:47 INFO]: Starting minecraft server version 1.21.8
+[11:22:47 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:22:49 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:22:49 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+paper 1.21.9 build 59 — startup-smoke-pass
+[11:22:55 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:22:59 INFO]: Starting minecraft server version 1.21.9
+[11:23:00 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:23:00 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:23:00 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+purpur 1.21.9 build 2505 — startup-smoke-pass
+[11:23:06 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:23:10 INFO]: Starting minecraft server version 1.21.9
+[11:23:11 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:23:12 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:23:12 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+paper 1.21.10 build 130 — startup-smoke-pass
+[11:23:17 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:23:20 INFO]: Starting minecraft server version 1.21.10
+[11:23:22 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:23:22 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:23:22 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+purpur 1.21.10 build 2535 — startup-smoke-pass
+[11:23:28 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:23:31 INFO]: Starting minecraft server version 1.21.10
+[11:23:33 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:23:33 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:23:33 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+paper 1.21.11 build 132 — startup-smoke-pass
+[11:23:38 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:23:42 INFO]: Starting minecraft server version 1.21.11
+[11:23:43 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:23:43 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:23:44 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+purpur 1.21.11 build 2568 — startup-smoke-pass
+[11:23:50 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:23:55 INFO]: Starting minecraft server version 1.21.11
+[11:23:57 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:23:57 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:23:57 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+folia 1.21.11 build 14 — startup-smoke-pass
+[11:24:03 INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.2+13-jvmci-23.1-b30; GraalVM Community GraalVM CE 21.0.2+13.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:24:07 INFO]: Starting minecraft server version 1.21.11
+[11:24:09 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:24:09 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:24:09 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+paper 26.1.1 build 29 — startup-smoke-pass
+[11:24:15 INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.4+7-jvmci-25.2-b20; GraalVM Community GraalVM CE 25.2.4+7.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:24:18 INFO]: Starting minecraft server version 26.1.1
+[11:24:19 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:24:19 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:24:19 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+paper 26.1.2 build 74 — startup-smoke-pass
+[11:24:25 INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.4+7-jvmci-25.2-b20; GraalVM Community GraalVM CE 25.2.4+7.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:24:28 INFO]: Starting minecraft server version 26.1.2
+[11:24:29 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:24:29 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:24:29 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+purpur 26.1.2 build 2592 — startup-smoke-pass
+[11:24:34 INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.4+7-jvmci-25.2-b20; GraalVM Community GraalVM CE 25.2.4+7.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:24:37 INFO]: Starting minecraft server version 26.1.2
+[11:24:38 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:24:39 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:24:39 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+folia 26.1.2 build 8 — startup-smoke-pass
+[11:24:44 INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.4+7-jvmci-25.2-b20; GraalVM Community GraalVM CE 25.2.4+7.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:24:47 INFO]: Starting minecraft server version 26.1.2
+[11:24:48 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:24:48 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:24:48 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+paper 26.2 build 134 — startup-smoke-pass
+[11:24:55 INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.4+7-jvmci-25.2-b20; GraalVM Community GraalVM CE 25.2.4+7.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:24:58 INFO]: Starting minecraft server version 26.2
+[11:24:59 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:24:59 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:24:59 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+purpur 26.2 build 2633 — startup-smoke-pass
+[11:25:05 INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.4+7-jvmci-25.2-b20; GraalVM Community GraalVM CE 25.2.4+7.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:25:08 INFO]: Starting minecraft server version 26.2
+[11:25:09 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:25:09 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:25:09 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+folia 26.2 build 7 — startup-smoke-pass
+[11:25:15 INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.4+7-jvmci-25.2-b20; GraalVM Community GraalVM CE 25.2.4+7.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:25:18 INFO]: Starting minecraft server version 26.2
+[11:25:19 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:25:19 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:25:19 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+paper 26.3 build 222 — startup-smoke-pass
+[11:36:30 INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.4+7-jvmci-25.2-b20; GraalVM Community GraalVM CE 25.2.4+7.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:36:33 INFO]: Starting minecraft server version 26.3
+[11:36:34 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:36:34 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:36:34 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+purpur 26.3 build 2654 — startup-smoke-pass
+[11:36:35 INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.4+7-jvmci-25.2-b20; GraalVM Community GraalVM CE 25.2.4+7.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:36:38 INFO]: Starting minecraft server version 26.3
+[11:36:39 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:36:39 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:36:39 INFO]: [ZenRTP] ZenRTP has been disabled!
+
+folia 26.3 build 5 — startup-smoke-pass
+[11:36:40 INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.4+7-jvmci-25.2-b20; GraalVM Community GraalVM CE 25.2.4+7.1) on Linux 7.3.0-2-cachyos (amd64)
+[11:36:43 INFO]: Starting minecraft server version 26.3
+[11:36:43 INFO]: [ZenRTP] ZenRTP v1.2.0-alpha.1+mc1.21-26.3 has been enabled!
+[11:36:43 INFO]: ZENRTP » Configuration has been reloaded successfully!
+[11:36:43 INFO]: [ZenRTP] ZenRTP has been disabled!

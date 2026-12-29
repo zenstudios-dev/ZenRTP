@@ -1,0 +1,51 @@
+prefix: "&d&lZENRTP &8» &r"
+
+# Command messages
+player-only: "&cThis command can only be used by players."
+no-permission: "&cYou don't have permission to use this command."
+rtp-usage: "&cUsage: /rtp [world]"
+rtpo-usage: "&cUsage: /rtpo <player> [world]"
+admin-usage: "&cUsage: /zenrtp reload"
+player-not-found: "&cPlayer not found."
+world-not-found: "&cWorld not found."
+cannot-teleport-self: "&cYou cannot teleport yourself with /rtpo!"
+no-world-permission: "&cYou don't have permission to RTP in this world!"
+daily-limit-reached: "&cYou've reached your daily RTP limit! Try again tomorrow."
+
+# Cooldown message
+cooldown: "&cYou must wait &e%time% &cseconds before using RTP again!"
+
+# Teleport messages
+teleport-starting: "&7Preparing random teleport &8· &cDon't move!"
+# Shown each second during teleport-delay. Placeholder: %seconds%
+teleport-countdown: "&7Teleporting in &d&l%seconds% &7..."
+teleport-success: "&aTeleported! &7Enjoy your new surroundings."
+teleport-success-other: "&a%player% &7has been teleported."
+teleport-failed: "&cFailed to find a safe location! Please try again."
+teleport-cancelled: "&cRandom teleport cancelled!"
+teleport-world-disabled: "&cRandom teleport is disabled in this world!"
+teleport-other-starting: "&7Teleporting &d%player% &8· &7please wait..."
+teleport-other-success: "&aYou have been teleported to a random location by &d%sender%&a!"
+teleport-in-progress: "&cYou are already teleporting! Please wait for the current teleport to complete."
+
+# Location information
+teleport-location: "&7Location: &e%x%, %y%, %z% &7in &e%world%"
+teleport-time: "&7Teleport took &e%time%ms"
+
+# Cost messages
+insufficient-hunger: "&cYou need at least &d%hunger% &chunger points to use RTP!"
+insufficient-xp: "&cYou need at least &d%xp% &cexperience levels to use RTP!"
+insufficient-currency: "&cYou need at least &d$%amount% &cto use RTP!"
+cost-applied: "&7Cost: &d-%hunger% hunger &7and &d-%xp% XP levels"
+
+# Title messages
+title-teleporting: "&d&lTELEPORTING..."
+subtitle-teleporting: "&7Finding safe location..."
+title-success: "&a&lTELEPORTED!"
+subtitle-success: "&7Welcome to your new location!"
+title-cancelled: "&c&lTELEPORT CANCELLED!"
+subtitle-cancelled: "&7You moved and your teleport was cancelled!"
+
+# Admin messages
+config-reloading: "&eReloading ZenRTP configuration..."
+config-reloaded: "&aConfiguration has been reloaded successfully!"

@@ -1,0 +1,837 @@
+{
+  "date": "2026-10-24",
+  "cases": [
+    {
+      "project": "paper",
+      "version": "1.21",
+      "status": "startup-smoke-pass",
+      "build": 130,
+      "url": "https://fill-data.papermc.io/v1/objects/ab9bb1afc3cea6978a0c03ce8448aa654fe8a9c4dddf341e7cbda1b0edaa73f5/paper-1.21-130.jar",
+      "sha256": "ab9bb1afc3cea6978a0c03ce8448aa654fe8a9c4dddf341e7cbda1b0edaa73f5",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-final-smoke/paper-1.21/smoke.log",
+      "player_scenarios": "unverified",
+      "plugin_sha256": "2da0d195f624576284409b8b95ebc664b835a0349927cc9cc64b5df06db9eee4"
+    },
+    {
+      "project": "purpur",
+      "version": "1.21",
+      "status": "startup-smoke-pass",
+      "build": "2284",
+      "url": "https://api.purpurmc.org/v2/purpur/1.21/2284/download",
+      "sha256": "12885008efdc4777eba85e4ec3e35f6b916ccbbb168a4453506b4596e028abcb",
+      "plugin_sha256": "01eb1302946ebd6c2a549b12b05c337a79b69f2f60825ab17dc6798b751a4c0b",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/purpur-1.21/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "spigot",
+      "version": "1.21",
+      "status": "requires-local-buildtools-jar",
+      "build": "4344",
+      "refs": {
+        "BuildData": "533b02cd6ba8dbf8c8607250b02bf2d8c36421e8",
+        "Bukkit": "bb4e97c60d2978a1d008f21295a5234228341e14",
+        "CraftBukkit": "19bf846569f71fa9b64bf50b43154945124e44bc",
+        "Spigot": "a759b629cbf86401aab56b8c3f21a635e9e76c15"
+      }
+    },
+    {
+      "project": "folia",
+      "version": "1.21",
+      "status": "unavailable",
+      "build": null
+    },
+    {
+      "project": "paper",
+      "version": "1.21.1",
+      "status": "startup-smoke-pass",
+      "build": 133,
+      "url": "https://fill-data.papermc.io/v1/objects/39bd8c00b9e18de91dcabd3cc3dcfa5328685a53b7187a2f63280c22e2d287b9/paper-1.21.1-133.jar",
+      "sha256": "39bd8c00b9e18de91dcabd3cc3dcfa5328685a53b7187a2f63280c22e2d287b9",
+      "plugin_sha256": "01eb1302946ebd6c2a549b12b05c337a79b69f2f60825ab17dc6798b751a4c0b",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/paper-1.21.1/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "purpur",
+      "version": "1.21.1",
+      "status": "startup-smoke-pass",
+      "build": "2329",
+      "url": "https://api.purpurmc.org/v2/purpur/1.21.1/2329/download",
+      "sha256": "30403cf54f981f16e1403f172645e82d3e4a59ad6c9f1d8e98df99edb1f8ae4c",
+      "plugin_sha256": "01eb1302946ebd6c2a549b12b05c337a79b69f2f60825ab17dc6798b751a4c0b",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/purpur-1.21.1/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "spigot",
+      "version": "1.21.1",
+      "status": "startup-smoke-pass",
+      "build": "4344",
+      "refs": {
+        "BuildData": "533b02cd6ba8dbf8c8607250b02bf2d8c36421e8",
+        "Bukkit": "bb4e97c60d2978a1d008f21295a5234228341e14",
+        "CraftBukkit": "19bf846569f71fa9b64bf50b43154945124e44bc",
+        "Spigot": "a759b629cbf86401aab56b8c3f21a635e9e76c15"
+      },
+      "sha256": "ff2e992745b83199563229e3fd24cefe07c41e3d0e79183f5e0eec2ce36aa2a1",
+      "plugin_sha256": "01eb1302946ebd6c2a549b12b05c337a79b69f2f60825ab17dc6798b751a4c0b",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/spigot-1.21.1/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "folia",
+      "version": "1.21.1",
+      "status": "unavailable",
+      "build": null
+    },
+    {
+      "project": "paper",
+      "version": "1.21.2",
+      "status": "unavailable",
+      "build": null
+    },
+    {
+      "project": "purpur",
+      "version": "1.21.2",
+      "status": "unavailable",
+      "build": null
+    },
+    {
+      "project": "spigot",
+      "version": "1.21.2",
+      "status": "requires-local-buildtools-jar",
+      "build": "4398",
+      "refs": {
+        "BuildData": "0c5ebabcb4ce41f69a7d2319b468b6faee434038",
+        "Bukkit": "ed0ec4893b5f755e2493e652091bba42dc7ad742",
+        "CraftBukkit": "561ceb92b22c58ad05c546883cd320da4498d0b9",
+        "Spigot": "60c9969b3e34b1a7c8f06e358241399b5f47bfb1"
+      }
+    },
+    {
+      "project": "folia",
+      "version": "1.21.2",
+      "status": "unavailable",
+      "build": null
+    },
+    {
+      "project": "paper",
+      "version": "1.21.3",
+      "status": "startup-smoke-pass",
+      "build": 83,
+      "url": "https://fill-data.papermc.io/v1/objects/87e973e1d338e869e7fdbc4b8fadc1579d7bb0246a0e0cf6e5700ace6c8bc17e/paper-1.21.3-83.jar",
+      "sha256": "87e973e1d338e869e7fdbc4b8fadc1579d7bb0246a0e0cf6e5700ace6c8bc17e",
+      "plugin_sha256": "01eb1302946ebd6c2a549b12b05c337a79b69f2f60825ab17dc6798b751a4c0b",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/paper-1.21.3/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "purpur",
+      "version": "1.21.3",
+      "status": "startup-smoke-pass",
+      "build": "2358",
+      "url": "https://api.purpurmc.org/v2/purpur/1.21.3/2358/download",
+      "sha256": "445acfeead6380a533b45e75f0703a2668f5a976b9d65d477a0307d7032be56e",
+      "plugin_sha256": "01eb1302946ebd6c2a549b12b05c337a79b69f2f60825ab17dc6798b751a4c0b",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/purpur-1.21.3/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "spigot",
+      "version": "1.21.3",
+      "status": "requires-local-buildtools-jar",
+      "build": "4398",
+      "refs": {
+        "BuildData": "0c5ebabcb4ce41f69a7d2319b468b6faee434038",
+        "Bukkit": "ed0ec4893b5f755e2493e652091bba42dc7ad742",
+        "CraftBukkit": "561ceb92b22c58ad05c546883cd320da4498d0b9",
+        "Spigot": "60c9969b3e34b1a7c8f06e358241399b5f47bfb1"
+      }
+    },
+    {
+      "project": "folia",
+      "version": "1.21.3",
+      "status": "unavailable",
+      "build": null
+    },
+    {
+      "project": "paper",
+      "version": "1.21.4",
+      "status": "startup-smoke-pass",
+      "build": 232,
+      "url": "https://fill-data.papermc.io/v1/objects/5ee4f542f628a14c644410b08c94ea42e772ef4d29fe92973636b6813d4eaffc/paper-1.21.4-232.jar",
+      "sha256": "5ee4f542f628a14c644410b08c94ea42e772ef4d29fe92973636b6813d4eaffc",
+      "plugin_sha256": "8f9f8287dae6779e0abecf953c81599a6f12ca54006dc299c10e694bea9a0e83",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/paper-1.21.4/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "purpur",
+      "version": "1.21.4",
+      "status": "startup-smoke-pass",
+      "build": "2416",
+      "url": "https://api.purpurmc.org/v2/purpur/1.21.4/2416/download",
+      "sha256": "5d5e7fbac52581f468768260a6ca3fa5879dcb7839ecf2bfbba342a1c639793d",
+      "plugin_sha256": "8f9f8287dae6779e0abecf953c81599a6f12ca54006dc299c10e694bea9a0e83",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/purpur-1.21.4/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "spigot",
+      "version": "1.21.4",
+      "status": "requires-local-buildtools-jar",
+      "build": "4458",
+      "refs": {
+        "BuildData": "686446e5669a9aab7d35179fd989032560f289fc",
+        "Bukkit": "a3d67ef041c520a1225a6ce4bd8d777ad23886b0",
+        "CraftBukkit": "fb3f2b6452a010c4511c59cdee78ae5803cc0b7a",
+        "Spigot": "73860e064edc2599604dd46c0bc5202283e57e9c"
+      }
+    },
+    {
+      "project": "folia",
+      "version": "1.21.4",
+      "status": "startup-smoke-pass",
+      "build": 6,
+      "url": "https://fill-data.papermc.io/v1/objects/dcf2333211c1468c8eddc482bc8549600818cc661a709124a79c752f8fa2ac3a/folia-1.21.4-6.jar",
+      "sha256": "dcf2333211c1468c8eddc482bc8549600818cc661a709124a79c752f8fa2ac3a",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/folia-1.21.4/smoke.log",
+      "player_scenarios": "unverified",
+      "plugin_sha256": "8f9f8287dae6779e0abecf953c81599a6f12ca54006dc299c10e694bea9a0e83"
+    },
+    {
+      "project": "paper",
+      "version": "1.21.5",
+      "status": "startup-smoke-pass",
+      "build": 114,
+      "url": "https://fill-data.papermc.io/v1/objects/2ae6ae22adf417699746e0f89fc2ef6cb6ee050a5f6608cee58f0535d60b509e/paper-1.21.5-114.jar",
+      "sha256": "2ae6ae22adf417699746e0f89fc2ef6cb6ee050a5f6608cee58f0535d60b509e",
+      "plugin_sha256": "8f9f8287dae6779e0abecf953c81599a6f12ca54006dc299c10e694bea9a0e83",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/paper-1.21.5/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "purpur",
+      "version": "1.21.5",
+      "status": "startup-smoke-pass",
+      "build": "2450",
+      "url": "https://api.purpurmc.org/v2/purpur/1.21.5/2450/download",
+      "sha256": "2a2fd9b54d21a7bb6101afbe7c940fb286372e1a52c6dcfab209509ed558999d",
+      "plugin_sha256": "8f9f8287dae6779e0abecf953c81599a6f12ca54006dc299c10e694bea9a0e83",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/purpur-1.21.5/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "spigot",
+      "version": "1.21.5",
+      "status": "requires-local-buildtools-jar",
+      "build": "4504",
+      "refs": {
+        "BuildData": "9b48cd40193ae9f0cebbadce39052a242485eb4c",
+        "Bukkit": "c80061286e3bb33d611e1034fe6794ab98256582",
+        "CraftBukkit": "dacd062dd1c6d6a06f0774a837ea18ddf89edb6d",
+        "Spigot": "270012a3149d0a6e4200bcbb8dde44fc63dbe863"
+      }
+    },
+    {
+      "project": "folia",
+      "version": "1.21.5",
+      "status": "startup-smoke-pass",
+      "build": 12,
+      "url": "https://fill-data.papermc.io/v1/objects/ebeb8f2f9e97fd972c89ebc276bc547c6194c6542d3a1884e3cfef7228f69cdb/folia-1.21.5-12.jar",
+      "sha256": "ebeb8f2f9e97fd972c89ebc276bc547c6194c6542d3a1884e3cfef7228f69cdb",
+      "plugin_sha256": "8f9f8287dae6779e0abecf953c81599a6f12ca54006dc299c10e694bea9a0e83",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/folia-1.21.5/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "paper",
+      "version": "1.21.6",
+      "status": "startup-smoke-pass",
+      "build": 48,
+      "url": "https://fill-data.papermc.io/v1/objects/35e2dfa66b3491b9d2f0bb033679fa5aca1e1fdf097e7a06a80ce8afeda5c214/paper-1.21.6-48.jar",
+      "sha256": "35e2dfa66b3491b9d2f0bb033679fa5aca1e1fdf097e7a06a80ce8afeda5c214",
+      "plugin_sha256": "8f9f8287dae6779e0abecf953c81599a6f12ca54006dc299c10e694bea9a0e83",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/paper-1.21.6/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "purpur",
+      "version": "1.21.6",
+      "status": "startup-smoke-pass",
+      "build": "2465",
+      "url": "https://api.purpurmc.org/v2/purpur/1.21.6/2465/download",
+      "sha256": "65d7d50c226c20ebdbfebd0eb6a48fcfa712d6cc07cb39f7943f328ec495691c",
+      "plugin_sha256": "8f9f8287dae6779e0abecf953c81599a6f12ca54006dc299c10e694bea9a0e83",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/purpur-1.21.6/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "spigot",
+      "version": "1.21.6",
+      "status": "requires-local-buildtools-jar",
+      "build": "4518",
+      "refs": {
+        "BuildData": "281ac0de7a76d808753ede97d11b034bc801b63d",
+        "Bukkit": "263d8147c921a2e04d6713c792622c9c74f00a26",
+        "CraftBukkit": "98f7fa28ed76204d2d290abb1c8b8083ed1787fb",
+        "Spigot": "d5ca3f833bb6128d88eaab2211b9c203953d23db"
+      }
+    },
+    {
+      "project": "folia",
+      "version": "1.21.6",
+      "status": "startup-smoke-pass",
+      "build": 6,
+      "url": "https://fill-data.papermc.io/v1/objects/917a8abaa542c1d0ef0e969693e227a7bfe1c42e671aaa806309e00a64efc234/folia-1.21.6-6.jar",
+      "sha256": "917a8abaa542c1d0ef0e969693e227a7bfe1c42e671aaa806309e00a64efc234",
+      "plugin_sha256": "ece0923fe54f6709c7e36e02a0df77c21cab6416a99f70a78a3ec162b2166c7c",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/folia-1.21.6/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "paper",
+      "version": "1.21.7",
+      "status": "startup-smoke-pass",
+      "build": 32,
+      "url": "https://fill-data.papermc.io/v1/objects/83838188699cb2837e55b890fb1a1d39ad0710285ed633fbf9fc14e9f47ce078/paper-1.21.7-32.jar",
+      "sha256": "83838188699cb2837e55b890fb1a1d39ad0710285ed633fbf9fc14e9f47ce078",
+      "plugin_sha256": "ece0923fe54f6709c7e36e02a0df77c21cab6416a99f70a78a3ec162b2166c7c",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/paper-1.21.7/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "purpur",
+      "version": "1.21.7",
+      "status": "startup-smoke-pass",
+      "build": "2477",
+      "url": "https://api.purpurmc.org/v2/purpur/1.21.7/2477/download",
+      "sha256": "35ad2632e17f1d0e78496e61074b71e23d3180e6eb8f5c3fa978909b681c043e",
+      "plugin_sha256": "ece0923fe54f6709c7e36e02a0df77c21cab6416a99f70a78a3ec162b2166c7c",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/purpur-1.21.7/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "spigot",
+      "version": "1.21.7",
+      "status": "requires-local-buildtools-jar",
+      "build": "4534",
+      "refs": {
+        "BuildData": "851ec26f86db9951c78dd8868e0b474c2290ecd2",
+        "Bukkit": "9ef6c8db34776b9d661a91e2d44c0a2d4e43e6cb",
+        "CraftBukkit": "65f1f1130a7052e7c8018e3bd579470edf206833",
+        "Spigot": "7c52c662ccee93e52a21c54a1b8f93721e4ec773"
+      }
+    },
+    {
+      "project": "folia",
+      "version": "1.21.7",
+      "status": "unavailable",
+      "build": null
+    },
+    {
+      "project": "paper",
+      "version": "1.21.8",
+      "status": "startup-smoke-pass",
+      "build": 60,
+      "url": "https://fill-data.papermc.io/v1/objects/8de7c52c3b02403503d16fac58003f1efef7dd7a0256786843927fa92ee57f1e/paper-1.21.8-60.jar",
+      "sha256": "8de7c52c3b02403503d16fac58003f1efef7dd7a0256786843927fa92ee57f1e",
+      "plugin_sha256": "ece0923fe54f6709c7e36e02a0df77c21cab6416a99f70a78a3ec162b2166c7c",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/paper-1.21.8/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "purpur",
+      "version": "1.21.8",
+      "status": "startup-smoke-pass",
+      "build": "2497",
+      "url": "https://api.purpurmc.org/v2/purpur/1.21.8/2497/download",
+      "sha256": "dd7b227f2555601c39cec091df678275f0a81fa7ed68ce954ec4924bb4575c46",
+      "plugin_sha256": "ece0923fe54f6709c7e36e02a0df77c21cab6416a99f70a78a3ec162b2166c7c",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/purpur-1.21.8/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "spigot",
+      "version": "1.21.8",
+      "status": "requires-local-buildtools-jar",
+      "build": "4534",
+      "refs": {
+        "BuildData": "851ec26f86db9951c78dd8868e0b474c2290ecd2",
+        "Bukkit": "9ef6c8db34776b9d661a91e2d44c0a2d4e43e6cb",
+        "CraftBukkit": "65f1f1130a7052e7c8018e3bd579470edf206833",
+        "Spigot": "7c52c662ccee93e52a21c54a1b8f93721e4ec773"
+      }
+    },
+    {
+      "project": "folia",
+      "version": "1.21.8",
+      "status": "startup-smoke-pass",
+      "build": 6,
+      "url": "https://fill-data.papermc.io/v1/objects/233843cfd5001b6f658fcab549178d694cc37f0277d004ea295de0a94c57278f/folia-1.21.8-6.jar",
+      "sha256": "233843cfd5001b6f658fcab549178d694cc37f0277d004ea295de0a94c57278f",
+      "plugin_sha256": "ece0923fe54f6709c7e36e02a0df77c21cab6416a99f70a78a3ec162b2166c7c",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/folia-1.21.8/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "paper",
+      "version": "1.21.9",
+      "status": "startup-smoke-pass",
+      "build": 59,
+      "url": "https://fill-data.papermc.io/v1/objects/aec002e77c7566e49494fdf05430b96078ffd1d7430e652d4f338fef951e7a10/paper-1.21.9-59.jar",
+      "sha256": "aec002e77c7566e49494fdf05430b96078ffd1d7430e652d4f338fef951e7a10",
+      "plugin_sha256": "ece0923fe54f6709c7e36e02a0df77c21cab6416a99f70a78a3ec162b2166c7c",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/paper-1.21.9/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "purpur",
+      "version": "1.21.9",
+      "status": "startup-smoke-pass",
+      "build": "2505",
+      "url": "https://api.purpurmc.org/v2/purpur/1.21.9/2505/download",
+      "sha256": "53cd77c09870120fe74d4808ba54dd22c95b1f177d4e9db03ec1a6d0c43bafbd",
+      "plugin_sha256": "76cc2f13c2a2aae76b11eff4255fb283714e56317b4fe35a37e6328334fa6949",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/purpur-1.21.9/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "spigot",
+      "version": "1.21.9",
+      "status": "requires-local-buildtools-jar",
+      "build": "4570",
+      "refs": {
+        "BuildData": "6cf716da198f9d94f9c36e36d9be6417c5c24824",
+        "Bukkit": "54dd32b56af7278dc8128a0b2fb54f91dca6b433",
+        "CraftBukkit": "5c73aaf1ef20a463bc6b0079bcb585b14e1968b5",
+        "Spigot": "6e369ba56125a52a628785448c15afa062a76932"
+      }
+    },
+    {
+      "project": "folia",
+      "version": "1.21.9",
+      "status": "unavailable",
+      "build": null
+    },
+    {
+      "project": "paper",
+      "version": "1.21.10",
+      "status": "startup-smoke-pass",
+      "build": 130,
+      "url": "https://fill-data.papermc.io/v1/objects/158703f75a26f842ea656b3dc6d75bf3d1ec176b97a2c36384d0b80b3871af53/paper-1.21.10-130.jar",
+      "sha256": "158703f75a26f842ea656b3dc6d75bf3d1ec176b97a2c36384d0b80b3871af53",
+      "plugin_sha256": "76cc2f13c2a2aae76b11eff4255fb283714e56317b4fe35a37e6328334fa6949",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/paper-1.21.10/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "purpur",
+      "version": "1.21.10",
+      "status": "startup-smoke-pass",
+      "build": "2535",
+      "url": "https://api.purpurmc.org/v2/purpur/1.21.10/2535/download",
+      "sha256": "4159783677b08b6395782e6150cb28646c70ed988b7948c09e01aa5a5e90f548",
+      "plugin_sha256": "76cc2f13c2a2aae76b11eff4255fb283714e56317b4fe35a37e6328334fa6949",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/purpur-1.21.10/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "spigot",
+      "version": "1.21.10",
+      "status": "requires-local-buildtools-jar",
+      "build": "4570",
+      "refs": {
+        "BuildData": "6cf716da198f9d94f9c36e36d9be6417c5c24824",
+        "Bukkit": "54dd32b56af7278dc8128a0b2fb54f91dca6b433",
+        "CraftBukkit": "5c73aaf1ef20a463bc6b0079bcb585b14e1968b5",
+        "Spigot": "6e369ba56125a52a628785448c15afa062a76932"
+      }
+    },
+    {
+      "project": "folia",
+      "version": "1.21.10",
+      "status": "unavailable",
+      "build": null
+    },
+    {
+      "project": "paper",
+      "version": "1.21.11",
+      "status": "startup-smoke-pass",
+      "build": 132,
+      "url": "https://fill-data.papermc.io/v1/objects/5ffef465eeeb5f2a3c23a24419d97c51afd7dbb4923ff42df9a3f58bba1ccfba/paper-1.21.11-132.jar",
+      "sha256": "5ffef465eeeb5f2a3c23a24419d97c51afd7dbb4923ff42df9a3f58bba1ccfba",
+      "plugin_sha256": "76cc2f13c2a2aae76b11eff4255fb283714e56317b4fe35a37e6328334fa6949",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/paper-1.21.11/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "purpur",
+      "version": "1.21.11",
+      "status": "startup-smoke-pass",
+      "build": "2568",
+      "url": "https://api.purpurmc.org/v2/purpur/1.21.11/2568/download",
+      "sha256": "ee199511bf0a970ee8459fe3a351703fec37293f00bc2de1c5cb746c7e4acc34",
+      "plugin_sha256": "76cc2f13c2a2aae76b11eff4255fb283714e56317b4fe35a37e6328334fa6949",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/purpur-1.21.11/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "spigot",
+      "version": "1.21.11",
+      "status": "requires-local-buildtools-jar",
+      "build": "4598",
+      "refs": {
+        "BuildData": "beeae81d9ac5521b767517cee44d0c345a8be3fb",
+        "Bukkit": "9daba7255f227a8f9cf3a02a3df0a2285556be58",
+        "CraftBukkit": "d74c5d880bd53a6cb44e74eaa5a9167fa07a82c2",
+        "Spigot": "56165cab196da9518bcb05be7183420eaf261410"
+      }
+    },
+    {
+      "project": "folia",
+      "version": "1.21.11",
+      "status": "startup-smoke-pass",
+      "build": 14,
+      "url": "https://fill-data.papermc.io/v1/objects/f52c408490a0225611e67907a3ca19f7e6da2c6bc899e715d5f46844e7103c39/folia-1.21.11-14.jar",
+      "sha256": "f52c408490a0225611e67907a3ca19f7e6da2c6bc899e715d5f46844e7103c39",
+      "plugin_sha256": "76cc2f13c2a2aae76b11eff4255fb283714e56317b4fe35a37e6328334fa6949",
+      "java": "/home/maybeizen/.sdkman/candidates/java/21.0.2-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/folia-1.21.11/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "paper",
+      "version": "26.1",
+      "status": "unavailable",
+      "build": null
+    },
+    {
+      "project": "purpur",
+      "version": "26.1",
+      "status": "unavailable",
+      "build": null
+    },
+    {
+      "project": "spigot",
+      "version": "26.1",
+      "status": "requires-local-buildtools-jar",
+      "build": "4632",
+      "refs": {
+        "BuildData": "1766f29a5430bb246f77e2fe24debb93a26a587d",
+        "Bukkit": "b5342f1ad2869a496f29d1d320744c00b161a162",
+        "CraftBukkit": "690a40233e2e171d94e2b99577b2b55b10d76d81",
+        "Spigot": "566f9723ddc5625b20aaa5f7acee9e8328ba5399"
+      }
+    },
+    {
+      "project": "folia",
+      "version": "26.1",
+      "status": "unavailable",
+      "build": null
+    },
+    {
+      "project": "paper",
+      "version": "26.1.1",
+      "status": "startup-smoke-pass",
+      "build": 29,
+      "url": "https://fill-data.papermc.io/v1/objects/43d08ed52c7af4e9f72769122501a5c15f99c7ace0c428a3eef040fd3f6fdbc5/paper-26.1.1-29.jar",
+      "sha256": "43d08ed52c7af4e9f72769122501a5c15f99c7ace0c428a3eef040fd3f6fdbc5",
+      "plugin_sha256": "76cc2f13c2a2aae76b11eff4255fb283714e56317b4fe35a37e6328334fa6949",
+      "java": "/home/maybeizen/.sdkman/candidates/java/25.2.4-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/paper-26.1.1/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "purpur",
+      "version": "26.1.1",
+      "status": "unavailable",
+      "build": null
+    },
+    {
+      "project": "spigot",
+      "version": "26.1.1",
+      "status": "requires-local-buildtools-jar",
+      "build": "4632",
+      "refs": {
+        "BuildData": "1766f29a5430bb246f77e2fe24debb93a26a587d",
+        "Bukkit": "b5342f1ad2869a496f29d1d320744c00b161a162",
+        "CraftBukkit": "690a40233e2e171d94e2b99577b2b55b10d76d81",
+        "Spigot": "566f9723ddc5625b20aaa5f7acee9e8328ba5399"
+      }
+    },
+    {
+      "project": "folia",
+      "version": "26.1.1",
+      "status": "unavailable",
+      "build": null
+    },
+    {
+      "project": "paper",
+      "version": "26.1.2",
+      "status": "startup-smoke-pass",
+      "build": 74,
+      "url": "https://fill-data.papermc.io/v1/objects/1d70b1dab9cf4a6de615209a536f3a45a2186240253c428213ce2188ab95e5f7/paper-26.1.2-74.jar",
+      "sha256": "1d70b1dab9cf4a6de615209a536f3a45a2186240253c428213ce2188ab95e5f7",
+      "plugin_sha256": "76cc2f13c2a2aae76b11eff4255fb283714e56317b4fe35a37e6328334fa6949",
+      "java": "/home/maybeizen/.sdkman/candidates/java/25.2.4-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/paper-26.1.2/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "purpur",
+      "version": "26.1.2",
+      "status": "startup-smoke-pass",
+      "build": "2592",
+      "url": "https://api.purpurmc.org/v2/purpur/26.1.2/2592/download",
+      "sha256": "d88e3826a7f3ad3cb4b07be02fc732ba732bf1a1b113d96b605e9f8d1d119608",
+      "plugin_sha256": "76cc2f13c2a2aae76b11eff4255fb283714e56317b4fe35a37e6328334fa6949",
+      "java": "/home/maybeizen/.sdkman/candidates/java/25.2.4-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/purpur-26.1.2/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "spigot",
+      "version": "26.1.2",
+      "status": "requires-local-buildtools-jar",
+      "build": "4632",
+      "refs": {
+        "BuildData": "1766f29a5430bb246f77e2fe24debb93a26a587d",
+        "Bukkit": "b5342f1ad2869a496f29d1d320744c00b161a162",
+        "CraftBukkit": "690a40233e2e171d94e2b99577b2b55b10d76d81",
+        "Spigot": "566f9723ddc5625b20aaa5f7acee9e8328ba5399"
+      }
+    },
+    {
+      "project": "folia",
+      "version": "26.1.2",
+      "status": "startup-smoke-pass",
+      "build": 8,
+      "url": "https://fill-data.papermc.io/v1/objects/607afd1c3320008e1ffd2eaee6780ace4419d5f8c527b75e79f259be79ebf57b/folia-26.1.2-8.jar",
+      "sha256": "607afd1c3320008e1ffd2eaee6780ace4419d5f8c527b75e79f259be79ebf57b",
+      "plugin_sha256": "76cc2f13c2a2aae76b11eff4255fb283714e56317b4fe35a37e6328334fa6949",
+      "java": "/home/maybeizen/.sdkman/candidates/java/25.2.4-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/folia-26.1.2/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "paper",
+      "version": "26.2",
+      "status": "startup-smoke-pass",
+      "build": 134,
+      "url": "https://fill-data.papermc.io/v1/objects/3cce0a4922baf79bd8e1275ee5ff9f073f24675770e09b0d4be9442d513e7a6b/paper-26.2-134.jar",
+      "sha256": "3cce0a4922baf79bd8e1275ee5ff9f073f24675770e09b0d4be9442d513e7a6b",
+      "plugin_sha256": "76cc2f13c2a2aae76b11eff4255fb283714e56317b4fe35a37e6328334fa6949",
+      "java": "/home/maybeizen/.sdkman/candidates/java/25.2.4-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/paper-26.2/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "purpur",
+      "version": "26.2",
+      "status": "startup-smoke-pass",
+      "build": "2633",
+      "url": "https://api.purpurmc.org/v2/purpur/26.2/2633/download",
+      "sha256": "41f7c0535c1cec47ede48d25c8d9bd7f053d4dc44f87293e5a007314dbcfc32c",
+      "plugin_sha256": "76cc2f13c2a2aae76b11eff4255fb283714e56317b4fe35a37e6328334fa6949",
+      "java": "/home/maybeizen/.sdkman/candidates/java/25.2.4-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/purpur-26.2/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "spigot",
+      "version": "26.2",
+      "status": "requires-local-buildtools-jar",
+      "build": "4648",
+      "refs": {
+        "BuildData": "41bd187bd86ec1444d2dc9e0188e53559cf870b3",
+        "Bukkit": "a176036de14dbd873fcfed8f3111723cdb34e12c",
+        "CraftBukkit": "96ae8cd2f4f8bfcee57193455d0714f2bd4fcd1f",
+        "Spigot": "8db49a2b72ef138a615856934957da2978f72f08"
+      }
+    },
+    {
+      "project": "folia",
+      "version": "26.2",
+      "status": "startup-smoke-pass",
+      "build": 7,
+      "url": "https://fill-data.papermc.io/v1/objects/128a634192261cd38bb4a5dc54075018a0f896fd6c6f529e37dca6e99e32b3b3/folia-26.2-7.jar",
+      "sha256": "128a634192261cd38bb4a5dc54075018a0f896fd6c6f529e37dca6e99e32b3b3",
+      "plugin_sha256": "76cc2f13c2a2aae76b11eff4255fb283714e56317b4fe35a37e6328334fa6949",
+      "java": "/home/maybeizen/.sdkman/candidates/java/25.2.4-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-runtime/folia-26.2/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "paper",
+      "version": "26.3",
+      "status": "startup-smoke-pass",
+      "build": 222,
+      "url": "https://fill-data.papermc.io/v1/objects/f649771a2190214306fb0cfba22c7b2cbac5df6308b1158309593603ed07d488/paper-26.3-222.jar",
+      "sha256": "f649771a2190214306fb0cfba22c7b2cbac5df6308b1158309593603ed07d488",
+      "java": "/home/maybeizen/.sdkman/candidates/java/25.2.4-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-final-smoke/paper-26.3/smoke.log",
+      "player_scenarios": "unverified",
+      "plugin_sha256": "888df7b19242ac17df2e69b657c8196f5fb13a44a1b6b2748111bd77413b01ba"
+    },
+    {
+      "project": "purpur",
+      "version": "26.3",
+      "status": "startup-smoke-pass",
+      "build": "2654",
+      "url": "https://api.purpurmc.org/v2/purpur/26.3/2654/download",
+      "sha256": "a22d86bb993491a2d4fe77eca77c247541f1720ce19f68c7af0881c443b9878e",
+      "java": "/home/maybeizen/.sdkman/candidates/java/25.2.4-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-final-smoke/purpur-26.3/smoke.log",
+      "player_scenarios": "unverified",
+      "plugin_sha256": "888df7b19242ac17df2e69b657c8196f5fb13a44a1b6b2748111bd77413b01ba"
+    },
+    {
+      "project": "spigot",
+      "version": "26.3",
+      "status": "startup-smoke-pass",
+      "build": "4663",
+      "refs": {
+        "BuildData": "39e62795554dcf6b62e922bc061705b3dc228f88",
+        "Bukkit": "29025a7ed5789807e11158a2263316b13ed50c3b",
+        "CraftBukkit": "c4db4c38d647c099a7c4736143043fa1440f648f",
+        "Spigot": "bed90fca391bc35f0dbbcdc7ce5d7bb28e533681"
+      },
+      "sha256": "dc46e4d16d3d98db92a0dd61d3e646c7e94ceac8b536a5c801c433e9d432a5ce",
+      "plugin_sha256": "888df7b19242ac17df2e69b657c8196f5fb13a44a1b6b2748111bd77413b01ba",
+      "java": "/home/maybeizen/.sdkman/candidates/java/25.2.4-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-final-smoke/spigot-26.3/smoke.log",
+      "player_scenarios": "unverified"
+    },
+    {
+      "project": "folia",
+      "version": "26.3",
+      "status": "startup-smoke-pass",
+      "build": 5,
+      "url": "https://fill-data.papermc.io/v1/objects/c105f6be9463b2da37568b620e81b9ab2f6a6ae771f8fff9caf7a1c0946b340a/folia-26.3-5.jar",
+      "sha256": "c105f6be9463b2da37568b620e81b9ab2f6a6ae771f8fff9caf7a1c0946b340a",
+      "java": "/home/maybeizen/.sdkman/candidates/java/25.2.4-graalce/bin/java",
+      "exit_code": 0,
+      "errors": [],
+      "log": "/tmp/zenrtp-final-smoke/folia-26.3/smoke.log",
+      "player_scenarios": "unverified",
+      "plugin_sha256": "888df7b19242ac17df2e69b657c8196f5fb13a44a1b6b2748111bd77413b01ba"
+    }
+  ],
+  "player_acceptance": {
+    "folia@1.21.4": {
+      "status": "pass",
+      "protocol": "1.21.4",
+      "plugin_sha256": "2da0d195f624576284409b8b95ebc664b835a0349927cc9cc64b5df06db9eee4"
+    },
+    "spigot@1.21.1": {
+      "status": "pass",
+      "protocol": "1.21.1",
+      "plugin_sha256": "2da0d195f624576284409b8b95ebc664b835a0349927cc9cc64b5df06db9eee4"
+    }
+  }
+}

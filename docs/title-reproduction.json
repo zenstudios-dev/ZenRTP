@@ -1,0 +1,22 @@
+{
+  "baseline": {
+    "timing": {
+      "fadeIn": 10,
+      "stay": 40,
+      "fadeOut": 10
+    },
+    "elapsed_ms": 3122,
+    "request_still_pending": true,
+    "expired_while_pending": true
+  },
+  "native_paper": {
+    "timing": {
+      "fadeIn": 10,
+      "stay": 1728000,
+      "fadeOut": 0
+    },
+    "elapsed_ms": 3118,
+    "request_still_pending": true,
+    "expired_while_pending": false
+  }
+}
