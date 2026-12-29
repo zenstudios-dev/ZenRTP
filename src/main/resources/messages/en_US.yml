@@ -1,0 +1,45 @@
+# ZenRTP Messages (en_US) — MiniMessage format
+prefix: "<gradient:#22c55e:#14b8a6><bold>ZenRTP</bold></gradient> <dark_gray>»</dark_gray> "
+
+no-permission: "<red>You do not have permission to use that command.</red>"
+player-only: "<red>This command can only be executed by a player.</red>"
+player-not-found: "<red>Player not found or offline.</red>"
+profile-not-found: "<red>Teleport profile <yellow><profile></yellow> does not exist.</red>"
+world-not-found: "<red>Target world <yellow><world></yellow> is not loaded.</red>"
+teleport-world-disabled: "<red>Random teleportation is disabled in that world.</red>"
+
+teleport-in-progress: "<yellow>A random teleportation is already in progress.</yellow>"
+nothing-to-cancel: "<yellow>You do not have an active random teleportation to cancel.</yellow>"
+cooldown: "<red>Please wait <yellow><time>s</yellow> before using random teleport again.</red>"
+daily-limit-reached: "<red>You have reached your daily random teleportation limit.</red>"
+
+insufficient-hunger: "<red>You need at least <yellow><hunger></yellow> hunger to teleport.</red>"
+insufficient-xp: "<red>You need at least <yellow><xp></yellow> XP levels to teleport.</red>"
+insufficient-currency: "<red>You need <yellow><amount></yellow> to use random teleport.</red>"
+economy-unavailable: "<red>Economy service is currently unavailable. Paid teleportation is disabled.</red>"
+
+teleport-starting: "<gray>Searching for a safe destination. Do not move...</gray>"
+teleport-countdown: "<gold>Teleporting in <yellow><seconds></yellow>s...</gold>"
+teleport-success: "<green>Teleported to <white><x>, <y>, <z></white> in <aqua><world></aqua> <dark_gray>(<time>ms)</dark_gray>.</green>"
+teleport-success-other: "<green>Randomly teleported <yellow><player></yellow>.</green>"
+teleport-cancelled: "<red>Random teleportation cancelled.</red>"
+teleport-failed: "<red>Could not find a safe destination. Please try again.</red>"
+
+title-teleporting: "<gradient:#22c55e:#14b8a6><bold>Teleporting</bold></gradient>"
+subtitle-teleporting: "<gray>Hold still while a safe spot is found...</gray>"
+title-success: "<green><bold>Arrived!</bold></green>"
+subtitle-success: "<gray>Welcome to the wilderness.</gray>"
+title-cancelled: "<red><bold>Cancelled</bold></red>"
+subtitle-cancelled: "<gray>Teleportation was interrupted.</gray>"
+
+config-reloading: "<gray>Reloading ZenRTP configuration...</gray>"
+config-reloaded: "<green>ZenRTP configuration reloaded successfully.</green>"
+config-reload-failed: "<red>Configuration reload failed. Previous valid configuration remains active; check console for details.</red>"
+
+version-info: "<gray>ZenRTP <white>v<version></white> running on ZenLib <white>v<zenlib></white>.</gray>"
+profiles-header: "<gray>Configured RTP profiles:</gray>"
+profiles-entry: "<dark_gray> - </dark_gray><aqua><name></aqua> <dark_gray>(</dark_gray><white><world></white>, <yellow><shape></yellow>, <white><min>..<max></white><dark_gray>)</dark_gray>"
+debug-status: "<gray>Active: <white><active></white> | Queue: <white><queue></white> | Loads: <white><loads></white> | Searches: <white><searches></white> | Attempts: <white><attempts></white> | Failures: <white><failures></white></gray>"
+
+help-header: "<gray>ZenRTP Commands:</gray>"
+help-body: "<aqua>/rtp [profile|cancel]</aqua> <dark_gray>-</dark_gray> <gray>Randomly teleport or cancel</gray>\n<aqua>/rtpo <player> [profile]</aqua> <dark_gray>-</dark_gray> <gray>Administratively teleport a player</gray>\n<aqua>/zenrtp reload|profiles|status|version|teleport</aqua> <dark_gray>-</dark_gray> <gray>Administration</gray>"

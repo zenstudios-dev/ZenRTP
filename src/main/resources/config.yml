@@ -1,88 +1,135 @@
-# ZenRTP Main Configuration
-# Made by maybeizen
+# ZenRTP Configuration (Schema v2)
+# Automated migration from v1 preserves existing distance, cooldown, delay, cost,
+# and per-world-settings entries (with a backup at config.yml.v1.bak).
+schema-version: 2
 
-cooldown: 30 # time in seconds between random teleports
-enable-sounds: true # whether to play sounds for teleport events
-teleport-delay: 3 # delay in seconds before teleporting (0 for instant)
-max-attempts: 100 # maximum attempts to find a safe location
-min-distance: 1000 # minimum distance from spawn
-max-distance: 10000 # maximum distance from spawn
-center-x: 0 # center X coordinate for random teleport area
-center-z: 0 # center Z coordinate for random teleport area
-min-y: 60 # minimum Y level for teleport location
-max-y: 120 # maximum Y level for teleport location
-safe-location-check: true # whether to check for safe locations
+# Default profile used when /rtp is executed without specifying a profile
+# and no profile explicitly targets the player's current world.
+default-profile: "default"
 
-# block types at feet or below feet that make a location unsafe
-# adding many blocks here may degrade performance!
-# https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
+# Named random teleportation profiles.
+# Supported shapes: CIRCLE, ANNULUS, SQUARE, RECTANGLE
+profiles:
+  default:
+    world: "world"
+    display-name: "Wilderness"
+    description: "Standard Overworld wilderness random teleportation."
+    permission: ""
+    shape: "CIRCLE"
+    center-x: 0
+    center-z: 0
+    min-radius: 1000
+    max-radius: 10000
+    max-radius-z: 10000
+    min-y: -60
+    max-y: 256
+    safe-location-check: true
+    require-sky-visibility: true
+    generate-chunks: true
+    allowed-biomes: []
+    denied-biomes:
+      - "ocean"
+      - "deep_ocean"
+      - "cold_ocean"
+      - "deep_cold_ocean"
+      - "lukewarm_ocean"
+      - "deep_lukewarm_ocean"
+      - "warm_ocean"
+      - "frozen_ocean"
+      - "deep_frozen_ocean"
+    cooldown: 30
+    warmup: 3
+    currency-cost: 0.0
+    hunger-cost: 0
+    xp-cost: 0
+    max-attempts: 64
+    timeout-seconds: 15
+
+  nether:
+    world: "world_nether"
+    display-name: "Nether"
+    description: "Roof-safe Nether random teleportation."
+    permission: "zenrtp.profile.nether"
+    shape: "CIRCLE"
+    center-x: 0
+    center-z: 0
+    min-radius: 250
+    max-radius: 4000
+    max-radius-z: 4000
+    min-y: 32
+    max-y: 120
+    safe-location-check: true
+    require-sky-visibility: false
+    generate-chunks: true
+    allowed-biomes: []
+    denied-biomes: []
+    cooldown: 45
+    warmup: 3
+    currency-cost: 0.0
+    hunger-cost: 0
+    xp-cost: 0
+    max-attempts: 64
+    timeout-seconds: 15
+
+# Global world access controls.
+world-blacklist:
+  - "world_the_end"
+world-whitelist: []
+
+# Bounded asynchronous chunk loading.
+max-concurrent-chunk-loads: 4
+preload-radius: 1
+
+# Warmup & cancellation behavior.
+cancel-on-move: true
+movement-tolerance: 0.35
+cancel-on-damage: true
+cancel-on-death: true
+action-bar-countdown: true
+
+# Daily usage cap per player (0 = unlimited).
+daily-limit: 0
+
+# Economy & cost controls.
+require-costs: false
+fail-closed-economy: true
+refund-on-failure: true
+
+# Minimum distance from world spawn (0 = disabled).
+spawn-radius: 0
+
+# Post-teleport protection & visual effects (seconds, 0 = disabled).
+blindness-duration: 1
+nausea-duration: 0
+invulnerability-seconds: 2
+fire-resistance-seconds: 0
+
+# Titles & sounds.
+enable-titles: true
+title-fade-in: 10
+title-stay: 40
+title-fade-out: 10
+
+enable-sounds: true
+request-sound: "BLOCK_NOTE_BLOCK_PLING"
+teleport-sound: "ENTITY_ENDERMAN_TELEPORT"
+cancel-sound: "BLOCK_NOTE_BLOCK_BASS"
+
+# Unsafe materials rejected during surface safety evaluation.
 unsafe-blocks:
-    - LAVA
-    - FIRE
-    - SOUL_FIRE
-    - CACTUS
-    - MAGMA_BLOCK
-    - SWEET_BERRY_BUSH
-    - WITHER_ROSE
-    - POWDER_SNOW
-    - CAMPFIRE
-    - SOUL_CAMPFIRE
-    - POINTED_DRIPSTONE
+  - "LAVA"
+  - "WATER"
+  - "FIRE"
+  - "SOUL_FIRE"
+  - "CACTUS"
+  - "MAGMA_BLOCK"
+  - "SWEET_BERRY_BUSH"
+  - "WITHER_ROSE"
+  - "POWDER_SNOW"
+  - "CAMPFIRE"
+  - "SOUL_CAMPFIRE"
+  - "POINTED_DRIPSTONE"
 
-# require a clear column to build height (no solid blocks above feet)
-# this setting applies only to the overworld as there is no sky in the nether or the end.
-# per-world-settings can override the check for individual overworld environments.
-require-sky-visibility: true
-
-world-blacklist: [] # list of worlds where RTP is disabled
-world-whitelist: [] # list of worlds where RTP is enabled (empty = all except blacklist)
-preload-chunks: true # whether to preload chunks around teleport location
-preload-radius: 2 # radius of chunks to preload around teleport location
-max-concurrent-chunk-loads: 4 # plugin-wide async load limit (1-32); queued work is bounded
-cancel-on-move: true # whether player movement cancels a pending RTP
-
-spawn-radius: 0 # blocks from vanilla spawn to avoid (0 = disabled)
-avoid-near-players: false # whether to avoid teleporting near other players
-avoid-player-radius: 200 # min distance from other players to spawn (if avoid-near-players is true)
-
-# Multi-world and per-world configs
-per-world-settings:
-    example_world:
-        min-distance: 2000
-        max-distance: 20000
-        min-y: 70
-        max-y: 110
-        require-sky-visibility: false
-
-# cost settings
-hunger-cost: 0 # hunger points to consume (0-20, 0 = disabled)
-xp-cost: 0 # experience levels to consume (0 = disabled)
-# requires an economy plugin with Vault support; on Folia both plugins must support Folia
-# currency to consume when RTPing (0 = disabled)
-currency-cost: 0
-
-# daily and timed limits
-daily-limit: 0 # Max RTPs per player per day (0 = unlimited)
-
-# title settings
-enable-titles: true # whether to show titles during teleport
-title-fade-in: 10 # ticks for title fade in
-title-stay: 40 # ticks for success/cancellation titles; pending title stays until RTP finishes
-title-fade-out: 10 # ticks for title fade out
-enable-cancel-title: true # whether to show title when teleport is cancelled due to movement
-
-# effect settings
-blindness-duration: 1 # duration of blindness effect in seconds (0 = disabled)
-nausea-duration: 0 # duration of nausea effect in seconds (0 = disabled)
-invulnerability-seconds: 2 # seconds after teleport where player is invulnerable (0 = disabled)
-fire-resistance-seconds: 0 # seconds of fire resistance applied after teleport (0 = disabled)
-enable-cancel-sound: true # whether to play sound when teleport is cancelled due to movement
-cancel-sound: "BLOCK_NOTE_BLOCK_BASS" # sound to play when teleport is cancelled (e.g., BLOCK_NOTE_BLOCK_BASS, ENTITY_VILLAGER_NO)
-
-# advanced
-asynchronous-chunk-loading: true # deprecated compatibility key; all supported servers always load asynchronously
-teleport-on-login: false # whether to randomly teleport new players automatically
-
-# logging
-log-teleports: false # log all random teleports to console/file (for admin review)
-debug: false # verbose console logging for every RTP check (location attempts, rejections, pre-checks)
+# Diagnostics.
+log-teleports: false
+debug: false

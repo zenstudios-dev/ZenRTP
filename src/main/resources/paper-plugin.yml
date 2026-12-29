@@ -1,38 +1,69 @@
 name: ZenRTP
-version: v1.2.0-alpha.1+mc1.21-26.3
-main: me.maybeizen.ZenRTP.ZenRTP
-api-version: '1.21'
+version: "${version}"
+main: com.zenstudios.zenrtp.ZenRtpPlugin
+api-version: "1.21"
 folia-supported: true
-description: A simple and powerful random teleportation solution for Minecraft servers
-authors: ["maybeizen"]
-website: https://maybeizen.space
+description: Performant, profile-driven random teleportation plugin for Paper, Purpur, and Folia servers
+authors:
+  - Zen Studios
+  - maybeizen
 dependencies:
-    server:
-        Vault:
-            load: BEFORE
-            required: false
-            join-classpath: true
-        PlaceholderAPI:
-            load: BEFORE
-            required: false
-            join-classpath: false
+  server:
+    ZenLib:
+      load: BEFORE
+      required: true
+      join-classpath: true
+    PlaceholderAPI:
+      load: BEFORE
+      required: false
+      join-classpath: true
+    WorldGuard:
+      load: BEFORE
+      required: false
+      join-classpath: true
 
 permissions:
-    zenrtp.use:
-        description: Allows using /rtp
-        default: true
-    zenrtp.others:
-        description: Allows using /rtpo to teleport other players
-        default: op
-    zenrtp.admin:
-        description: Allows using /zenrtp reload
-        default: op
-    zenrtp.bypass.cooldown:
-        description: Bypass RTP cooldown
-        default: op
-    zenrtp.bypass.cost:
-        description: Bypass RTP costs
-        default: op
-    zenrtp.bypass.daily:
-        description: Bypass daily RTP limit
-        default: op
+  zenrtp.use:
+    description: Allows using /rtp
+    default: true
+  zenrtp.cancel:
+    description: Allows cancelling an active random teleport via /rtp cancel
+    default: true
+  zenrtp.others:
+    description: Allows teleporting another player via /rtpo or /zenrtp teleport
+    default: op
+  zenrtp.bypass.cooldown:
+    description: Bypass RTP cooldowns
+    default: op
+  zenrtp.bypass.warmup:
+    description: Bypass RTP warmups
+    default: op
+  zenrtp.bypass.cost:
+    description: Bypass RTP hunger, XP, and economy costs unless require-costs is true
+    default: op
+  zenrtp.bypass.daily:
+    description: Bypass daily RTP usage limits
+    default: op
+  zenrtp.bypass.world:
+    description: Bypass world restrictions
+    default: op
+  zenrtp.admin:
+    description: Full ZenRTP administrative access
+    default: op
+    children:
+      zenrtp.admin.reload: true
+      zenrtp.admin.teleport: true
+      zenrtp.admin.debug: true
+      zenrtp.admin.version: true
+  zenrtp.admin.reload:
+    description: Allows reloading ZenRTP configuration
+    default: op
+  zenrtp.admin.teleport:
+    description: Allows administratively teleporting players
+    default: op
+  zenrtp.admin.debug:
+    description: Allows inspecting ZenRTP search diagnostics
+    default: op
+  zenrtp.admin.version:
+    description: Allows viewing ZenRTP version info
+    default: op

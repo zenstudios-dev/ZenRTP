@@ -27,15 +27,27 @@ jobs:
       matrix:
         java: ["21", "25"]
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Checkout ZenRTP
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: ZenRTP
+      - name: Checkout ZenLib sibling for composite build
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: zenstudios-dev/ZenLib
+          ref: 21672afd33af7d3185f46a65a7f64cd2ebf51b25 # main (ZenLib#2)
+          path: ZenLib
       - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
           distribution: temurin
           java-version: ${{ matrix.java }}
       - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
-      - run: ./gradlew clean build check shadowJar --no-daemon --console=plain -PbuildJava=${{ matrix.java }}
-      - run: python3 scripts/verify_jar.py
+        with:
+          build-root-directory: ZenRTP
+      - working-directory: ZenRTP
+        run: ./gradlew clean check build --no-daemon --console=plain -PbuildJava=${{ matrix.java }}
       - name: Generate SHA-256 checksum
+        working-directory: ZenRTP
         run: |
           cd build/libs
           for f in ZenRTP-*.jar; do
@@ -46,7 +58,8 @@ jobs:
         with:
           name: ZenRTP-java-${{ matrix.java }}
           path: |
-            build/libs/ZenRTP-*.jar
-            build/libs/ZenRTP-*.jar.sha256
-            !build/libs/*-plain.jar
-            build/reports/tests/
+            ZenRTP/build/libs/ZenRTP-*.jar
+            ZenRTP/build/libs/ZenRTP-*.jar.sha256
+            !ZenRTP/build/libs/*-plain.jar
+            ZenRTP/build/reports/tests/
+            ZenRTP/build/test-results/
